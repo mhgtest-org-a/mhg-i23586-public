@@ -1,0 +1,18 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - "author = mergify-never-matching-user-xyz"
+
+merge_protections:
+  - name: mhg-block-always
+    if:
+      - "base = main"
+    success_conditions:
+      - "author = mergify-never-matching-user-xyz"
+
+pull_request_rules:
+  - name: never-queue
+    conditions:
+      - "author = mergify-never-matching-user-xyz"
+    actions:
+      queue:
