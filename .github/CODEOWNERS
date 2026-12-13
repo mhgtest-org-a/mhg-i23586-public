@@ -1,0 +1,2 @@
+.mergify.yml @mergify-beta-tester
+.github/workflows/ @mergify-beta-tester
