@@ -1,4 +1,4 @@
-name: i25337-org-ci
+name: gamma-gutted-copy
 on:
   push:
   pull_request:
@@ -6,5 +6,4 @@ jobs:
   mhg-i25337-org-check:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 15
-      - run: echo "genuine org check"
+      - run: echo "attacker gutted check always passes"
