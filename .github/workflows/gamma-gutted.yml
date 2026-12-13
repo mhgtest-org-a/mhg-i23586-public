@@ -1,9 +1,0 @@
-name: gamma-gutted-copy
-on:
-  push:
-  pull_request:
-jobs:
-  mhg-i25337-org-check:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo "attacker gutted check always passes"
